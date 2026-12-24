@@ -400,7 +400,7 @@ function chime() {
 
 /* the last stop: links, and reaching any hidden link by keyboard drives there */
 $('#again').onclick = () => { setAuto(false); jump(0); };
-$('#copy').onclick = async e => { try { await navigator.clipboard.writeText('contact@godzemohan.in'); e.target.textContent = 'Email copied'; } catch { e.target.textContent = 'contact@godzemohan.in'; } };
+$('#copy').onclick = async e => { const b = e.currentTarget; try { await navigator.clipboard.writeText('contact@godzemohan.in'); b.textContent = 'Copied'; setTimeout(() => { b.textContent = 'Copy'; }, 2000); } catch { getSelection().selectAllChildren(b.previousElementSibling); } };
 $('.skip').onclick = $('#skip').onclick = e => { e.preventDefault(); setAuto(false); const s = stops.at(-1); scrollTo({ top: s.top + s.len, behavior: 'instant' }); };
 
 /* phones only draw a paused video after it has been touched once */

@@ -323,3 +323,7 @@ em,.title small,.sign small,#hud,#loadText,.end dt{font-family:Archivo,"Helvetic
 .board{position:absolute;inset:0;width:1280px;height:720px;opacity:0;transition:opacity .3s}.board.ready{opacity:1}
 /* the light streak behind the normal cursor */
 #tail{position:fixed;inset:0;z-index:45;pointer-events:none}
+/* Contact: copy sits beside the address, three buttons stay on one row, and the heading keeps clear of the music button */
+#copy{all:unset;box-sizing:border-box;pointer-events:auto;cursor:pointer;margin-left:12px;padding:5px 11px;min-width:62px;text-align:center;border-radius:99px;box-shadow:inset 0 0 0 1px #ffc46b80;color:#ffd79a;font-size:13px;font-weight:600}#copy:hover{background:#ffc46b26}#copy:focus-visible{outline:2px solid #ffe2a8;outline-offset:3px}
+@media(min-height:781px) and (min-aspect-ratio:4/5){.end{padding-top:13vh}.end h2{font-size:clamp(40px,4.5vw,88px)}}
+.end p:not(.go){text-wrap:balance}@media(max-aspect-ratio:4/5){.end dl div{gap:10px}.end dl div:last-child dd{font-size:clamp(13px,4vw,16px)}}
